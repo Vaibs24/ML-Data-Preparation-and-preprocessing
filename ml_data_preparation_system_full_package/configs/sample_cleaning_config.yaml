@@ -1,0 +1,9 @@
+type_overrides:
+  signup_date: datetime
+  customer_id: id
+  is_active: boolean
+
+return_intermediate: true
+target_column: null
+enable_health_report_text: true
+

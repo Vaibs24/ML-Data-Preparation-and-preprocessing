@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ml-data-preparation-system-full-package"
+version = "0.2.0"
+description = "Production-ready, ad-hoc-focused ML data preparation and cleaning toolkit"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "ML Data Preparation System Contributors" }
+]
+keywords = ["data-cleaning", "feature-engineering", "ml", "preprocessing", "data-quality"]
+dependencies = [
+  "pandas>=1.5",
+  "numpy>=1.23",
+  "scipy>=1.10",
+  "scikit-learn>=1.2",
+  "matplotlib>=3.6",
+  "seaborn>=0.12",
+  "category-encoders>=2.6",
+  "pyyaml>=6.0",
+]
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ml_utils*", "automation*", "ml_data_prep*"]
+
